@@ -1,0 +1,563 @@
+{
+  "preregister_sha256": "ef1f3f475ec485cbf88368a29efdfd747d73bd7f8e90fee5a1a8c06201642c2e",
+  "engine_sha256": "e10a6faa1be8ce9f9861d6b460f9ea637cf0a04285963fa31b1812d698c43e91",
+  "model_sha256": {
+    "2027": "2a88c3f7aec0db7b10ffdf2d25c92d2c6dab6e933b3cd1f8853a74d739bdadfd",
+    "2029": "f96fe3a50dadf6b43c1a5210d6ece73a6087d971d9a6ac9fbf32b9dc1df25b92"
+  },
+  "banks": {
+    "A": {
+      "range": [
+        770000,
+        772048
+      ],
+      "means": {
+        "constant1": 53.966796875,
+        "constant2": 135.54541015625,
+        "constant3": 51.15478515625,
+        "maxweight": 91.625,
+        "expected": 99.07568359375,
+        "forecast": 99.4267578125,
+        "hysteresis": 105.2744140625,
+        "mpc4": 134.744140625,
+        "mpc8": 149.94384765625,
+        "rl1": 155.83447265625,
+        "rl2": 156.95556640625
+      },
+      "replay": {
+        "episodes": 22528,
+        "rounds": 1081344,
+        "mutations_rejected": 12,
+        "invalid": 0,
+        "metrics": {
+          "0": {
+            "latency_sum": 688642,
+            "available_shard_ticks": 190473,
+            "reward": 110524,
+            "commits": 346167,
+            "urgent": 63180,
+            "expired": 182016,
+            "urgent_expired": 1631,
+            "backlog": 15830
+          },
+          "1": {
+            "latency_sum": 902706,
+            "available_shard_ticks": 190866,
+            "reward": 277597,
+            "commits": 376444,
+            "urgent": 62900,
+            "expired": 148793,
+            "urgent_expired": 1778,
+            "backlog": 18776
+          },
+          "2": {
+            "latency_sum": 683782,
+            "available_shard_ticks": 190436,
+            "reward": 104765,
+            "commits": 345293,
+            "urgent": 63186,
+            "expired": 182926,
+            "urgent_expired": 1628,
+            "backlog": 15794
+          },
+          "3": {
+            "latency_sum": 1001195,
+            "available_shard_ticks": 191357,
+            "reward": 187648,
+            "commits": 382132,
+            "urgent": 62718,
+            "expired": 141378,
+            "urgent_expired": 1832,
+            "backlog": 20503
+          },
+          "4": {
+            "latency_sum": 944729,
+            "available_shard_ticks": 191046,
+            "reward": 202907,
+            "commits": 377922,
+            "urgent": 62703,
+            "expired": 146472,
+            "urgent_expired": 1857,
+            "backlog": 19619
+          },
+          "5": {
+            "latency_sum": 995684,
+            "available_shard_ticks": 191348,
+            "reward": 203626,
+            "commits": 382124,
+            "urgent": 62745,
+            "expired": 141402,
+            "urgent_expired": 1795,
+            "backlog": 20487
+          },
+          "6": {
+            "latency_sum": 824502,
+            "available_shard_ticks": 190685,
+            "reward": 215602,
+            "commits": 366200,
+            "urgent": 63007,
+            "expired": 160806,
+            "urgent_expired": 1731,
+            "backlog": 17007
+          },
+          "7": {
+            "latency_sum": 919526,
+            "available_shard_ticks": 191156,
+            "reward": 275956,
+            "commits": 381512,
+            "urgent": 63010,
+            "expired": 143838,
+            "urgent_expired": 1727,
+            "backlog": 18663
+          },
+          "8": {
+            "latency_sum": 833071,
+            "available_shard_ticks": 190846,
+            "reward": 307085,
+            "commits": 377762,
+            "urgent": 63208,
+            "expired": 149356,
+            "urgent_expired": 1644,
+            "backlog": 16895
+          },
+          "9": {
+            "latency_sum": 808720,
+            "available_shard_ticks": 190836,
+            "reward": 319149,
+            "commits": 379341,
+            "urgent": 63260,
+            "expired": 148484,
+            "urgent_expired": 1624,
+            "backlog": 16188
+          },
+          "10": {
+            "latency_sum": 818658,
+            "available_shard_ticks": 190888,
+            "reward": 321445,
+            "commits": 380000,
+            "urgent": 63241,
+            "expired": 147680,
+            "urgent_expired": 1633,
+            "backlog": 16333
+          }
+        }
+      },
+      "policy_independence": {
+        "3": 96256,
+        "4": 96256,
+        "5": 96256,
+        "6": 96256,
+        "7": 376,
+        "8": 376
+      },
+      "timing_median_seconds_2048": {
+        "8": 3.652697861,
+        "9": 0.017686945,
+        "10": 0.017430107
+      },
+      "endpoints": {
+        "2027": {
+          "paired_all_controls": {
+            "constant1": {
+              "gain": 101.86767578125,
+              "lower95": 98.31022392605733,
+              "upper95": 105.42512763644267,
+              "p95_normal_approx": true
+            },
+            "constant2": {
+              "gain": 20.2890625,
+              "lower95": 18.853258557101412,
+              "upper95": 21.724866442898588,
+              "p95_normal_approx": true
+            },
+            "constant3": {
+              "gain": 104.6796875,
+              "lower95": 101.21669969665906,
+              "upper95": 108.14267530334094,
+              "p95_normal_approx": true
+            },
+            "maxweight": {
+              "gain": 64.20947265625,
+              "lower95": 62.86849605969492,
+              "upper95": 65.55044925280508,
+              "p95_normal_approx": true
+            },
+            "expected": {
+              "gain": 56.7587890625,
+              "lower95": 55.34152055842128,
+              "upper95": 58.17605756657872,
+              "p95_normal_approx": true
+            },
+            "forecast": {
+              "gain": 56.40771484375,
+              "lower95": 54.991078913152386,
+              "upper95": 57.824350774347614,
+              "p95_normal_approx": true
+            },
+            "hysteresis": {
+              "gain": 50.56005859375,
+              "lower95": 47.957703735092856,
+              "upper95": 53.162413452407144,
+              "p95_normal_approx": true
+            },
+            "mpc4": {
+              "gain": 21.09033203125,
+              "lower95": 19.81605940898285,
+              "upper95": 22.36460465351715,
+              "p95_normal_approx": true
+            },
+            "mpc8": {
+              "gain": 5.890625,
+              "lower95": 4.641819533652021,
+              "upper95": 7.139430466347979,
+              "p95_normal_approx": true
+            }
+          },
+          "all_lower95_positive": true,
+          "timing_pass": true,
+          "pass": true
+        },
+        "2029": {
+          "paired_all_controls": {
+            "constant1": {
+              "gain": 102.98876953125,
+              "lower95": 99.44992740820318,
+              "upper95": 106.52761165429682,
+              "p95_normal_approx": true
+            },
+            "constant2": {
+              "gain": 21.41015625,
+              "lower95": 20.041548012221828,
+              "upper95": 22.778764487778172,
+              "p95_normal_approx": true
+            },
+            "constant3": {
+              "gain": 105.80078125,
+              "lower95": 102.30547804969493,
+              "upper95": 109.29608445030507,
+              "p95_normal_approx": true
+            },
+            "maxweight": {
+              "gain": 65.33056640625,
+              "lower95": 64.04013016945966,
+              "upper95": 66.62100264304034,
+              "p95_normal_approx": true
+            },
+            "expected": {
+              "gain": 57.8798828125,
+              "lower95": 56.52081852865856,
+              "upper95": 59.23894709634144,
+              "p95_normal_approx": true
+            },
+            "forecast": {
+              "gain": 57.52880859375,
+              "lower95": 56.18434353551192,
+              "upper95": 58.87327365198808,
+              "p95_normal_approx": true
+            },
+            "hysteresis": {
+              "gain": 51.68115234375,
+              "lower95": 49.12111491349506,
+              "upper95": 54.24118977400494,
+              "p95_normal_approx": true
+            },
+            "mpc4": {
+              "gain": 22.21142578125,
+              "lower95": 20.999167138172226,
+              "upper95": 23.423684424327774,
+              "p95_normal_approx": true
+            },
+            "mpc8": {
+              "gain": 7.01171875,
+              "lower95": 5.808325208411264,
+              "upper95": 8.215112291588737,
+              "p95_normal_approx": true
+            }
+          },
+          "all_lower95_positive": true,
+          "timing_pass": true,
+          "pass": true
+        }
+      },
+      "pass": true
+    },
+    "B": {
+      "range": [
+        780000,
+        782048
+      ],
+      "means": {
+        "constant1": 47.82080078125,
+        "constant2": 133.25341796875,
+        "constant3": 47.06494140625,
+        "maxweight": 87.86572265625,
+        "expected": 96.8017578125,
+        "forecast": 95.43310546875,
+        "hysteresis": 101.2783203125,
+        "mpc4": 131.9365234375,
+        "mpc8": 147.51220703125,
+        "rl1": 151.95849609375,
+        "rl2": 153.8388671875
+      },
+      "replay": {
+        "episodes": 22528,
+        "rounds": 1081344,
+        "mutations_rejected": 12,
+        "invalid": 0,
+        "metrics": {
+          "0": {
+            "latency_sum": 686396,
+            "available_shard_ticks": 190196,
+            "reward": 97937,
+            "commits": 345122,
+            "urgent": 63111,
+            "expired": 183246,
+            "urgent_expired": 1781,
+            "backlog": 15665
+          },
+          "1": {
+            "latency_sum": 898711,
+            "available_shard_ticks": 190617,
+            "reward": 272903,
+            "commits": 375846,
+            "urgent": 62840,
+            "expired": 149453,
+            "urgent_expired": 1918,
+            "backlog": 18734
+          },
+          "2": {
+            "latency_sum": 685329,
+            "available_shard_ticks": 190232,
+            "reward": 96389,
+            "commits": 344784,
+            "urgent": 63171,
+            "expired": 183425,
+            "urgent_expired": 1744,
+            "backlog": 15824
+          },
+          "3": {
+            "latency_sum": 999592,
+            "available_shard_ticks": 191078,
+            "reward": 179949,
+            "commits": 381527,
+            "urgent": 62699,
+            "expired": 142136,
+            "urgent_expired": 1955,
+            "backlog": 20370
+          },
+          "4": {
+            "latency_sum": 940174,
+            "available_shard_ticks": 190766,
+            "reward": 198250,
+            "commits": 377348,
+            "urgent": 62669,
+            "expired": 147219,
+            "urgent_expired": 1985,
+            "backlog": 19466
+          },
+          "5": {
+            "latency_sum": 993676,
+            "available_shard_ticks": 191065,
+            "reward": 195447,
+            "commits": 381403,
+            "urgent": 62733,
+            "expired": 142293,
+            "urgent_expired": 1909,
+            "backlog": 20337
+          },
+          "6": {
+            "latency_sum": 817655,
+            "available_shard_ticks": 190425,
+            "reward": 207418,
+            "commits": 365106,
+            "urgent": 62988,
+            "expired": 162070,
+            "urgent_expired": 1855,
+            "backlog": 16857
+          },
+          "7": {
+            "latency_sum": 916806,
+            "available_shard_ticks": 190911,
+            "reward": 270206,
+            "commits": 380941,
+            "urgent": 62994,
+            "expired": 144537,
+            "urgent_expired": 1841,
+            "backlog": 18555
+          },
+          "8": {
+            "latency_sum": 829911,
+            "available_shard_ticks": 190579,
+            "reward": 302105,
+            "commits": 377239,
+            "urgent": 63166,
+            "expired": 149984,
+            "urgent_expired": 1764,
+            "backlog": 16810
+          },
+          "9": {
+            "latency_sum": 806878,
+            "available_shard_ticks": 190563,
+            "reward": 311211,
+            "commits": 378707,
+            "urgent": 63188,
+            "expired": 149122,
+            "urgent_expired": 1786,
+            "backlog": 16204
+          },
+          "10": {
+            "latency_sum": 817512,
+            "available_shard_ticks": 190637,
+            "reward": 315062,
+            "commits": 379462,
+            "urgent": 63192,
+            "expired": 148208,
+            "urgent_expired": 1776,
+            "backlog": 16363
+          }
+        }
+      },
+      "policy_independence": {
+        "3": 96256,
+        "4": 96256,
+        "5": 96256,
+        "6": 96256,
+        "7": 376,
+        "8": 376
+      },
+      "timing_median_seconds_2048": {
+        "8": 3.793975117,
+        "9": 0.017417896,
+        "10": 0.017766432
+      },
+      "endpoints": {
+        "2027": {
+          "paired_all_controls": {
+            "constant1": {
+              "gain": 104.1376953125,
+              "lower95": 100.60762765844599,
+              "upper95": 107.66776296655401,
+              "p95_normal_approx": true
+            },
+            "constant2": {
+              "gain": 18.705078125,
+              "lower95": 17.3119625711153,
+              "upper95": 20.0981936788847,
+              "p95_normal_approx": true
+            },
+            "constant3": {
+              "gain": 104.8935546875,
+              "lower95": 101.40059709382543,
+              "upper95": 108.38651228117457,
+              "p95_normal_approx": true
+            },
+            "maxweight": {
+              "gain": 64.0927734375,
+              "lower95": 62.75439635101159,
+              "upper95": 65.4311505239884,
+              "p95_normal_approx": true
+            },
+            "expected": {
+              "gain": 55.15673828125,
+              "lower95": 53.70519603358106,
+              "upper95": 56.60828052891894,
+              "p95_normal_approx": true
+            },
+            "forecast": {
+              "gain": 56.525390625,
+              "lower95": 55.08923576728247,
+              "upper95": 57.96154548271753,
+              "p95_normal_approx": true
+            },
+            "hysteresis": {
+              "gain": 50.68017578125,
+              "lower95": 48.067805157038386,
+              "upper95": 53.292546405461614,
+              "p95_normal_approx": true
+            },
+            "mpc4": {
+              "gain": 20.02197265625,
+              "lower95": 18.79048854564131,
+              "upper95": 21.25345676685869,
+              "p95_normal_approx": true
+            },
+            "mpc8": {
+              "gain": 4.4462890625,
+              "lower95": 3.2388731276825373,
+              "upper95": 5.653704997317463,
+              "p95_normal_approx": true
+            }
+          },
+          "all_lower95_positive": true,
+          "timing_pass": true,
+          "pass": true
+        },
+        "2029": {
+          "paired_all_controls": {
+            "constant1": {
+              "gain": 106.01806640625,
+              "lower95": 102.55614880828938,
+              "upper95": 109.47998400421062,
+              "p95_normal_approx": true
+            },
+            "constant2": {
+              "gain": 20.58544921875,
+              "lower95": 19.24448426989154,
+              "upper95": 21.92641416760846,
+              "p95_normal_approx": true
+            },
+            "constant3": {
+              "gain": 106.77392578125,
+              "lower95": 103.23018299507393,
+              "upper95": 110.31766856742607,
+              "p95_normal_approx": true
+            },
+            "maxweight": {
+              "gain": 65.97314453125,
+              "lower95": 64.69464644361541,
+              "upper95": 67.25164261888459,
+              "p95_normal_approx": true
+            },
+            "expected": {
+              "gain": 57.037109375,
+              "lower95": 55.65720893296769,
+              "upper95": 58.41700981703231,
+              "p95_normal_approx": true
+            },
+            "forecast": {
+              "gain": 58.40576171875,
+              "lower95": 57.04610241324073,
+              "upper95": 59.76542102425927,
+              "p95_normal_approx": true
+            },
+            "hysteresis": {
+              "gain": 52.560546875,
+              "lower95": 50.02482031890593,
+              "upper95": 55.09627343109407,
+              "p95_normal_approx": true
+            },
+            "mpc4": {
+              "gain": 21.90234375,
+              "lower95": 20.72189959537646,
+              "upper95": 23.08278790462354,
+              "p95_normal_approx": true
+            },
+            "mpc8": {
+              "gain": 6.32666015625,
+              "lower95": 5.17071265774294,
+              "upper95": 7.48260765475706,
+              "p95_normal_approx": true
+            }
+          },
+          "all_lower95_positive": true,
+          "timing_pass": true,
+          "pass": true
+        }
+      },
+      "pass": true
+    }
+  },
+  "no_training": true,
+  "pass": true,
+  "completed_once": true
+}

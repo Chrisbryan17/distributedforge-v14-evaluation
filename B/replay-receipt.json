@@ -1,0 +1,118 @@
+{
+  "episodes": 22528,
+  "rounds": 1081344,
+  "mutations_rejected": 12,
+  "invalid": 0,
+  "metrics": {
+    "0": {
+      "latency_sum": 686396,
+      "available_shard_ticks": 190196,
+      "reward": 97937,
+      "commits": 345122,
+      "urgent": 63111,
+      "expired": 183246,
+      "urgent_expired": 1781,
+      "backlog": 15665
+    },
+    "1": {
+      "latency_sum": 898711,
+      "available_shard_ticks": 190617,
+      "reward": 272903,
+      "commits": 375846,
+      "urgent": 62840,
+      "expired": 149453,
+      "urgent_expired": 1918,
+      "backlog": 18734
+    },
+    "2": {
+      "latency_sum": 685329,
+      "available_shard_ticks": 190232,
+      "reward": 96389,
+      "commits": 344784,
+      "urgent": 63171,
+      "expired": 183425,
+      "urgent_expired": 1744,
+      "backlog": 15824
+    },
+    "3": {
+      "latency_sum": 999592,
+      "available_shard_ticks": 191078,
+      "reward": 179949,
+      "commits": 381527,
+      "urgent": 62699,
+      "expired": 142136,
+      "urgent_expired": 1955,
+      "backlog": 20370
+    },
+    "4": {
+      "latency_sum": 940174,
+      "available_shard_ticks": 190766,
+      "reward": 198250,
+      "commits": 377348,
+      "urgent": 62669,
+      "expired": 147219,
+      "urgent_expired": 1985,
+      "backlog": 19466
+    },
+    "5": {
+      "latency_sum": 993676,
+      "available_shard_ticks": 191065,
+      "reward": 195447,
+      "commits": 381403,
+      "urgent": 62733,
+      "expired": 142293,
+      "urgent_expired": 1909,
+      "backlog": 20337
+    },
+    "6": {
+      "latency_sum": 817655,
+      "available_shard_ticks": 190425,
+      "reward": 207418,
+      "commits": 365106,
+      "urgent": 62988,
+      "expired": 162070,
+      "urgent_expired": 1855,
+      "backlog": 16857
+    },
+    "7": {
+      "latency_sum": 916806,
+      "available_shard_ticks": 190911,
+      "reward": 270206,
+      "commits": 380941,
+      "urgent": 62994,
+      "expired": 144537,
+      "urgent_expired": 1841,
+      "backlog": 18555
+    },
+    "8": {
+      "latency_sum": 829911,
+      "available_shard_ticks": 190579,
+      "reward": 302105,
+      "commits": 377239,
+      "urgent": 63166,
+      "expired": 149984,
+      "urgent_expired": 1764,
+      "backlog": 16810
+    },
+    "9": {
+      "latency_sum": 806878,
+      "available_shard_ticks": 190563,
+      "reward": 311211,
+      "commits": 378707,
+      "urgent": 63188,
+      "expired": 149122,
+      "urgent_expired": 1786,
+      "backlog": 16204
+    },
+    "10": {
+      "latency_sum": 817512,
+      "available_shard_ticks": 190637,
+      "reward": 315062,
+      "commits": 379462,
+      "urgent": 63192,
+      "expired": 148208,
+      "urgent_expired": 1776,
+      "backlog": 16363
+    }
+  }
+}

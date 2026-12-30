@@ -1,0 +1,25 @@
+{
+  "archive": "DistributedForge-V14-Verified-Blind.zip",
+  "files": {
+    "A/control-receipt.json": "afc1c47d95b2108738c6f794fd40c1ee3da3d6a9f8a9ddcfa2760d582297a2c7",
+    "A/replay-receipt.json": "2b42b38c68cb13ffbfa15f15714535b67056c13056b1de92da86d96fc7623676",
+    "B/control-receipt.json": "afc1c47d95b2108738c6f794fd40c1ee3da3d6a9f8a9ddcfa2760d582297a2c7",
+    "B/replay-receipt.json": "7308157a885b87a93afe015b0dcfefee9201f0e675ef4dd26084c875cb141edb",
+    "CongestionSafety.lean": "8bc4a3082b8ffa1832f56042b41abb8be5136c08df69f541941b8c77e84f312e",
+    "HISTORICAL_README.md": "f90aea96d1d6705b5a7c8e2d617b8ec6c4c96ac8577ef85c00f7d950d632ee03",
+    "Reachability.lean": "cd144dd65d337933882c198e3d84e7ef7baf1c69f07e9f63e9a51c19ed6fd526",
+    "Safety.lean": "84876e852bdbcb42e52099a1eeb7d1a537a031ec872bf5adb9643c32c7c55d6b",
+    "audit.cpp": "aef051ecbd1c64da3edaebeef278e0ed22c9be5cfd3280d859ff5851050d5372",
+    "blind-receipt.json": "0969ff05b0c0c8c8ed5d184c562b6ee780b4f35db2b9d4eb885a439b8a381349",
+    "blind_control_verify.py": "ed8552ccd3cbbda568f08ab8e3b05977a2dc9a9d212ca33a59b21d79d284a1e2",
+    "control_verify.py": "010f6a67206c052acc5db26ea0877241c7b54edb950428186000c24ed016d30d",
+    "engine.cpp": "e10a6faa1be8ce9f9861d6b460f9ea637cf0a04285963fa31b1812d698c43e91",
+    "replay.py": "b03699ab2c07e9820138282d21629b59b8fd7573bdf26d2b431d53df9b5d5f8c",
+    "test.cpp": "471978e13ae99f265c238bcacc46b2580ca2f70818157a0b740c98b462ea5a6f",
+    "verify-blind.py": "7673c4f28e273aac81f9d5d02140e9eac3488cadc787d9577dac4b754ffe2452"
+  },
+  "original_path_map": {
+    "HISTORICAL_README.md": "README.md"
+  },
+  "sha256": "820c04d659dab6330012336231775e7f30d26fa63d17ec6d1cdd1ecb28f7f5e4"
+}
